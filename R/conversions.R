@@ -24,7 +24,9 @@
 #' as.character(w)
 as.POSIXlt.aweek <- function(x, tz = "", floor_day = FALSE, ...) {
 
-  as.POSIXlt(as.character(as.Date(x, floor_day)), tz = tz, ...)
+  dates <- as.character(as.Date(x, floor_day))
+  names(dates) <- names(x)
+  as.POSIXlt(dates, tz = tz, ...)
 
 }
 
