@@ -6,6 +6,13 @@ dats <- sprintf("%d-01-01", 2001:2019)
 
 dats <- as.Date(c(dats, NA_character_))
 
+test_that("dates that fail to parse produce missing weeks", {
+  dates <- c("29/02/2024", "29/02/2023", NA_character_)
+  weeks <- date2week(dates, week_start = 1L, format = "%d/%m/%Y")
+
+  expect_identical(as.character(weeks), c("2024-W09-4", NA_character_, NA_character_))
+})
+
 test_that("an error is thrown if something can't be converted to a date", {
                 
   expect_error(date2week(iris), "iris could not be converted to a date")                

@@ -201,7 +201,7 @@ date2week <- function(x, week_start = get_week_start(), floor_day = factor, nume
                         wday
                        )
     # set the missing data back to missing -----------------------------
-    the_week[nas] <- NA
+    the_week[is.na(the_date)] <- NA
 
     class(the_week) <- c("aweek", oldClass(the_week))
     attr(the_week, "week_start") <- week_start 
