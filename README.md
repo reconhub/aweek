@@ -6,10 +6,10 @@
 coverage](https://codecov.io/gh/reconhub/aweek/branch/master/graph/badge.svg)](https://codecov.io/gh/reconhub/aweek?branch=master)
 [![Downloads](https://cranlogs.r-pkg.org/badges/grand-total/aweek?color=ff69b4)](https://cran.r-project.org/package=aweek)
 [![DOI](https://zenodo.org/badge/172648833.svg)](https://zenodo.org/badge/latestdoi/172648833)
-[![R-CMD-check](https://github.com/zkamvar/aweek/workflows/R-CMD-check/badge.svg)](https://github.com/zkamvar/aweek/actions)
+[![R-CMD-check](https://github.com/reconhub/aweek/workflows/R-CMD-check/badge.svg)](https://github.com/reconhub/aweek/actions)
 <!-- badges: end -->
 
-# Welcome to the *aweek* package\!
+# Welcome to the *aweek* package\
 
 This package will convert dates to [US CDC
 epiweeks](https://wwwn.cdc.gov/nndss/document/MMWR_Week_overview.pdf),
@@ -34,17 +34,17 @@ remotes::install_github("reconhub/aweek")
 
 # Main Features
 
-  - `date2week()` converts dates to a week format (YYYY-Www-d) that can
+- `date2week()` converts dates to a week format (YYYY-Www-d) that can
     start on any day.
-  - `week2date()` / `as.Date()` does the backwards conversion from
+- `week2date()` / `as.Date()` does the backwards conversion from
     (YYYY-Www(-d)) to a numeric date.
-  - `get_aweek()` generates an aweek object from a week number
-  - `get_date()` converts a week number to a date
-  - `as.aweek()` converts dates, characters, and factors to aweek
+- `get_aweek()` generates an aweek object from a week number
+- `get_date()` converts a week number to a date
+- `as.aweek()` converts dates, characters, and factors to aweek
     objects.
-  - `factor_aweek()` creates an aggregated factor of weeks where the
+- `factor_aweek()` creates an aggregated factor of weeks where the
     levels contain all weeks within range.
-  - Dependencies only on R itself.
+- Dependencies only on R itself.
 
 <!-- -->
 
@@ -235,10 +235,10 @@ However, the ability to easily switch between day and week intervals is
 only available for the ISOweek package and all of the packages above
 have dependencies that require compiled code.
 
-  - [ISOweek](https://cran.r-project.org/package=ISOweek) converts dates
+- [ISOweek](https://cran.r-project.org/package=ISOweek) converts dates
     to ISO weeks as the “%W” and “%u” formats don’t exist in windows
-  - [lubridate](https://github.com/tidyverse/lubridate) performs general
+- [lubridate](https://github.com/tidyverse/lubridate) performs general
     datetime handling with some auxiliary functions that return the week
     or day of the week.
-  - [surveillance](https://surveillance.r-forge.r-project.org/)
+- [surveillance](https://surveillance.r-forge.r-project.org/)
     implements ISOWeekYear.
